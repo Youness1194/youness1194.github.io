@@ -1,184 +1,416 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Youness Hattabi | Hyperdoc</title>
-<meta name="description" content="Digital portfolio and hyperdoc of Youness Hattabi, software engineering student at ENSET Mohammedia.">
-<style>
-  :root { --bg:#faf8f4; --ink:#1a1a1a; --mute:#5c5c5c; --line:#e4dfd5; --card:#fff; --accent:#0f5c4d; }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
-  body { margin:0; font:17px/1.6 Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); }
-  h1,h2,h3,nav,.btn,.tag,.meta { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  a { color: var(--accent); }
-  nav { position:sticky; top:0; z-index:10; background:rgba(250,248,244,.94); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
-  nav ul { list-style:none; margin:0 auto; padding:0 16px; max-width:960px; display:flex; gap:4px 18px; flex-wrap:wrap; align-items:center; min-height:52px; }
-  nav a { text-decoration:none; font-size:14.5px; color:var(--ink); padding:6px 0; }
-  nav a:hover { color:var(--accent); }
-  nav .brand { font-weight:700; margin-right:auto; }
-  main { max-width:960px; margin:0 auto; padding:0 16px 64px; }
-  section { padding:44px 0 8px; }
-  h1 { font-size:clamp(34px,6vw,54px); line-height:1.08; margin:0 0 12px; letter-spacing:-.02em; }
-  h2 { font-size:26px; margin:0 0 6px; letter-spacing:-.01em; }
-  h3 { font-size:17px; margin:0 0 4px; }
-  .lead { font-size:19px; color:var(--mute); max-width:660px; }
-  .meta { color:var(--mute); font-size:14px; }
-  .btns { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
-  .btn { display:inline-block; padding:10px 16px; border-radius:8px; border:1px solid var(--ink); color:var(--ink); text-decoration:none; font-size:15px; background:transparent; }
-  .btn.primary { background:var(--ink); color:#fff; }
-  .btn:hover { border-color:var(--accent); }
-  .grid { display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); margin-top:16px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
-  .card p { margin:6px 0 10px; font-size:15.5px; }
-  .tag { display:inline-block; font-size:12.5px; padding:2px 9px; border:1px solid var(--line); border-radius:99px; color:var(--mute); margin:0 4px 4px 0; }
-  .video { aspect-ratio:16/9; background:#ece7dc; border:1px dashed #b9b2a2; border-radius:12px; display:flex; align-items:center; justify-content:center; text-align:center; padding:12px; color:var(--mute); font:14px/1.4 system-ui,sans-serif; }
-  iframe { width:100%; aspect-ratio:16/9; border:0; border-radius:12px; }
-  .doc-frame { width:100%; height:640px; border:1px solid var(--line); border-radius:12px; background:#fff; margin-top:14px; }
-  details { margin-top:12px; }
-  summary { cursor:pointer; font-family:system-ui,sans-serif; font-size:15px; }
-  footer { border-top:1px solid var(--line); padding:24px 16px; text-align:center; color:var(--mute); font:14px system-ui,sans-serif; }
-  @media (max-width:560px){ .doc-frame{height:460px;} body{font-size:16.5px;} }
-</style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Youness Hattabi | Hyperdoc</title>
+	<meta name="description"
+		content="Digital portfolio and hyperdoc of Youness Hattabi, software engineering student at ENSET Mohammedia.">
+	<style>
+		:root {
+			--bg: #faf8f4;
+			--ink: #1a1a1a;
+			--mute: #5c5c5c;
+			--line: #e4dfd5;
+			--card: #fff;
+			--accent: #0f5c4d;
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		html {
+			scroll-behavior: smooth;
+			scroll-padding-top: 64px;
+		}
+
+		body {
+			margin: 0;
+			font: 17px/1.6 Georgia, "Times New Roman", serif;
+			color: var(--ink);
+			background: var(--bg);
+		}
+
+		h1,
+		h2,
+		h3,
+		nav,
+		.btn,
+		.tag,
+		.meta {
+			font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+		}
+
+		a {
+			color: var(--accent);
+		}
+
+		nav {
+			position: sticky;
+			top: 0;
+			z-index: 10;
+			background: rgba(250, 248, 244, .94);
+			backdrop-filter: blur(6px);
+			border-bottom: 1px solid var(--line);
+		}
+
+		nav ul {
+			list-style: none;
+			margin: 0 auto;
+			padding: 0 16px;
+			max-width: 960px;
+			display: flex;
+			gap: 4px 18px;
+			flex-wrap: wrap;
+			align-items: center;
+			min-height: 52px;
+		}
+
+		nav a {
+			text-decoration: none;
+			font-size: 14.5px;
+			color: var(--ink);
+			padding: 6px 0;
+		}
+
+		nav a:hover {
+			color: var(--accent);
+		}
+
+		nav .brand {
+			font-weight: 700;
+			margin-right: auto;
+		}
+
+		main {
+			max-width: 960px;
+			margin: 0 auto;
+			padding: 0 16px 64px;
+		}
+
+		section {
+			padding: 44px 0 8px;
+		}
+
+		h1 {
+			font-size: clamp(34px, 6vw, 54px);
+			line-height: 1.08;
+			margin: 0 0 12px;
+			letter-spacing: -.02em;
+		}
+
+		h2 {
+			font-size: 26px;
+			margin: 0 0 6px;
+			letter-spacing: -.01em;
+		}
+
+		h3 {
+			font-size: 17px;
+			margin: 0 0 4px;
+		}
+
+		.lead {
+			font-size: 19px;
+			color: var(--mute);
+			max-width: 660px;
+		}
+
+		.meta {
+			color: var(--mute);
+			font-size: 14px;
+		}
+
+		.btns {
+			display: flex;
+			gap: 10px;
+			flex-wrap: wrap;
+			margin-top: 18px;
+		}
+
+		.btn {
+			display: inline-block;
+			padding: 10px 16px;
+			border-radius: 8px;
+			border: 1px solid var(--ink);
+			color: var(--ink);
+			text-decoration: none;
+			font-size: 15px;
+			background: transparent;
+		}
+
+		.btn.primary {
+			background: var(--ink);
+			color: #fff;
+		}
+
+		.btn:hover {
+			border-color: var(--accent);
+		}
+
+		.grid {
+			display: grid;
+			gap: 14px;
+			grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+			margin-top: 16px;
+		}
+
+		.card {
+			background: var(--card);
+			border: 1px solid var(--line);
+			border-radius: 12px;
+			padding: 16px 18px;
+		}
+
+		.card p {
+			margin: 6px 0 10px;
+			font-size: 15.5px;
+		}
+
+		.tag {
+			display: inline-block;
+			font-size: 12.5px;
+			padding: 2px 9px;
+			border: 1px solid var(--line);
+			border-radius: 99px;
+			color: var(--mute);
+			margin: 0 4px 4px 0;
+		}
+
+		.video {
+			aspect-ratio: 16/9;
+			background: #ece7dc;
+			border: 1px dashed #b9b2a2;
+			border-radius: 12px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			text-align: center;
+			padding: 12px;
+			color: var(--mute);
+			font: 14px/1.4 system-ui, sans-serif;
+		}
+
+		iframe {
+			width: 100%;
+			aspect-ratio: 16/9;
+			border: 0;
+			border-radius: 12px;
+		}
+
+		.doc-frame {
+			width: 100%;
+			height: 640px;
+			border: 1px solid var(--line);
+			border-radius: 12px;
+			background: #fff;
+			margin-top: 14px;
+		}
+
+		details {
+			margin-top: 12px;
+		}
+
+		summary {
+			cursor: pointer;
+			font-family: system-ui, sans-serif;
+			font-size: 15px;
+		}
+
+		footer {
+			border-top: 1px solid var(--line);
+			padding: 24px 16px;
+			text-align: center;
+			color: var(--mute);
+			font: 14px system-ui, sans-serif;
+		}
+
+		@media (max-width:560px) {
+			.doc-frame {
+				height: 460px;
+			}
+
+			body {
+				font-size: 16.5px;
+			}
+		}
+	</style>
 </head>
+
 <body>
 
-<nav>
-  <ul>
-    <li class="brand"><a href="#home">Youness Hattabi</a></li>
-    <li><a href="#portfolio">Portfolio</a></li>
-    <li><a href="#resume">Resume</a></li>
-    <li><a href="#offer">Offer &amp; Letter</a></li>
-    <li><a href="#evaluation">Evaluation</a></li>
-    <li><a href="#videos">Videos</a></li>
-    <li><a href="#links">Links</a></li>
-  </ul>
-</nav>
+	<nav>
+		<ul>
+			<li class="brand"><a href="#home">Youness Hattabi</a></li>
+			<li><a href="#portfolio">Portfolio</a></li>
+			<li><a href="#resume">Resume</a></li>
+			<li><a href="#offer">Offer &amp; Letter</a></li>
+			<li><a href="#evaluation">Evaluation</a></li>
+			<li><a href="#videos">Videos</a></li>
+			<li><a href="#links">Links</a></li>
+		</ul>
+	</nav>
 
-<main>
+	<main>
 
-<section id="home">
-  <p class="meta">HYPERDOC | ENGLISH, DIGITAL PROFESSIONAL COMMUNICATION | SEMESTER 4</p>
-  <h1>Software engineering student, full-stack and mobile.</h1>
-  <p class="lead">I am a computer engineering student at ENSET Mohammedia (2024 - 2027). I build web and mobile applications with Spring Boot, Angular, Vue.js and Flutter, and I am looking for a pre-hiring internship where I can design, build and ship real software.</p>
-  <div class="btns">
-    <a class="btn primary" href="assets/Youness_Hattabi_Resume_ONCF.pdf">Resume (PDF)</a>
-    <a class="btn" href="#videos">Watch the videos</a>
-    <a class="btn" href="#links">Contact</a>
-  </div>
+		<section id="home">
+			<p class="meta">HYPERDOC | ENGLISH, DIGITAL PROFESSIONAL COMMUNICATION | SEMESTER 4</p>
+			<h1>Software engineering student, full-stack and mobile.</h1>
+			<p class="lead">I am a computer engineering student at ENSET Mohammedia (2024 - 2027). I build
+				web and mobile applications with Spring Boot, Angular, Vue.js and Flutter, and I am
+				looking for a pre-hiring internship where I can design, build and ship real software.
+			</p>
+			<div class="btns">
+				<a class="btn primary" href="assets/Youness_HATTABI_Resume.pdf">Resume (PDF)</a>
+				<a class="btn" href="#videos">Watch the videos</a>
+				<a class="btn" href="#links">Contact</a>
+			</div>
 
-  <h3 style="margin-top:30px">About this hyperdoc</h3>
-  <p>This page brings together everything a recruiter needs in one place: my portfolio, an ATS-friendly resume, a real job offer with a cover letter written for it, my professional links, an evaluation of the course that taught me how to do all this, and three short videos. Use the menu above to jump to any section.</p>
-  <!-- Replace VIDEO_ID_HYPERDOC with the YouTube ID of the 1-minute hyperdoc video, then delete the placeholder div -->
-  <div class="video">1-minute video describing this hyperdoc (coming soon)</div>
-</section>
+			<h3 style="margin-top:30px">About this hyperdoc</h3>
+			<p>This page brings together everything a recruiter needs in one place: my portfolio, an
+				ATS-friendly resume, a real job offer with a cover letter written for it, my
+				professional links, an evaluation of the course that taught me how to do all this, and
+				three short videos. Use the menu above to jump to any section.</p>
+			<!-- Replace VIDEO_ID_HYPERDOC with the YouTube ID of the 1-minute hyperdoc video, then delete the placeholder div -->
+			<div class="video">1-minute video describing this hyperdoc (coming soon)</div>
+		</section>
 
-<section id="portfolio">
-  <h2>Portfolio</h2>
-  <p class="meta">Selected work from internships and projects.</p>
-  <div class="grid">
-    <div class="card">
-      <h3>dbwaggle social commerce platform</h3>
-      <p>Redesigned and refactored a platform made of a Flutter mobile app and a web app. Restructured the mobile architecture with GetX and built product, order, dashboard and seller features on REST APIs.</p>
-      <span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">REST</span><span class="tag">GitLab</span>
-      <div class="meta">Engineering intern, June - September 2026</div>
-    </div>
-    <div class="card">
-      <h3>CIS Benchmarks audit tool</h3>
-      <p>Desktop application that automates security compliance audits, detects non-compliance in system configurations and generates reports with corrective recommendations.</p>
-      <span class="tag">Security</span><span class="tag">Compliance</span><span class="tag">Desktop</span>
-      <div class="meta">HISNEO, August - September 2025</div>
-    </div>
-    <div class="card">
-      <h3>E-Bank microservices</h3>
-      <p>Spring Boot microservices banking project with JWT-based security.</p>
-      <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JWT</span>
-      <div class="meta"><a href="https://github.com/Youness1194/ebanking-ms">Source on GitHub</a></div>
-    </div>
-    <div class="card">
-      <h3>Pricing Tracking Tool</h3>
-      <p>Full-stack application for managing and tracking prices, with a REST API and analytical dashboards.</p>
-      <span class="tag">Angular</span><span class="tag">Spring Boot</span>
-    </div>
-    <div class="card">
-      <h3>LLM-powered code analysis CLI</h3>
-      <p>Command-line tool that analyzes software projects with large language models, flags maintainability and architecture issues and suggests refactorings.</p>
-      <span class="tag">Go</span><span class="tag">LLM</span><span class="tag">API</span>
-    </div>
-    <div class="card">
-      <h3>Intelligent educational chatbot</h3>
-      <p>Chatbot using semantic processing to deliver context-aware educational interactions.</p>
-      <span class="tag">Python</span><span class="tag">Django</span><span class="tag">Sentence Transformers</span>
-    </div>
-  </div>
-  <h3 style="margin-top:26px">Skills</h3>
-  <p><strong>Languages:</strong> Java, Python, C#, Dart, Go, C, JavaScript, TypeScript, PHP, SQL<br>
-     <strong>Frameworks:</strong> Spring Boot, Angular, Vue.js, Flutter, Laravel, Django, .NET MVC<br>
-     <strong>Data and tools:</strong> Oracle, PostgreSQL, MySQL, MongoDB, Git, GitLab, Docker, AWS, Firebase, Kafka, Axon, OpenAI API<br>
-     <strong>Spoken:</strong> Arabic (native), English (fluent), French (intermediate)</p>
-</section>
+		<section id="portfolio">
+			<h2>Portfolio</h2>
+			<p class="meta">Selected work from internships and projects.</p>
+			<div class="grid">
+				<div class="card">
+					<h3>dbwaggle social commerce platform</h3>
+					<p>Redesigned and refactored a platform made of a Flutter mobile app and a web
+						app. Restructured the mobile architecture with GetX and built product,
+						order, dashboard and seller features on REST APIs.</p>
+					<span class="tag">Flutter</span><span class="tag">GetX</span><span
+						class="tag">REST</span><span class="tag">GitLab</span>
+					<div class="meta">Engineering intern, June - September 2026</div>
+				</div>
+				<div class="card">
+					<h3>CIS Benchmarks audit tool</h3>
+					<p>Desktop application that automates security compliance audits, detects
+						non-compliance in system configurations and generates reports with
+						corrective recommendations.</p>
+					<span class="tag">Security</span><span class="tag">Compliance</span><span
+						class="tag">Desktop</span>
+					<div class="meta">HISNEO, August - September 2025</div>
+				</div>
+				<div class="card">
+					<h3>E-Bank microservices</h3>
+					<p>Spring Boot microservices banking project with JWT-based security.</p>
+					<span class="tag">Java</span><span class="tag">Spring Boot</span><span
+						class="tag">JWT</span>
+					<div class="meta"><a href="https://github.com/Youness1194/ebanking-ms">Source on
+							GitHub</a></div>
+				</div>
+				<div class="card">
+					<h3>Pricing Tracking Tool</h3>
+					<p>Full-stack application for managing and tracking prices, with a REST API and
+						analytical dashboards.</p>
+					<span class="tag">Angular</span><span class="tag">Spring Boot</span>
+				</div>
+				<div class="card">
+					<h3>LLM-powered code analysis CLI</h3>
+					<p>Command-line tool that analyzes software projects with large language models,
+						flags maintainability and architecture issues and suggests refactorings.
+					</p>
+					<span class="tag">Go</span><span class="tag">LLM</span><span
+						class="tag">API</span>
+				</div>
+				<div class="card">
+					<h3>Intelligent educational chatbot</h3>
+					<p>Chatbot using semantic processing to deliver context-aware educational
+						interactions.</p>
+					<span class="tag">Python</span><span class="tag">Django</span><span
+						class="tag">Sentence Transformers</span>
+				</div>
+			</div>
+			<h3 style="margin-top:26px">Skills</h3>
+			<p><strong>Languages:</strong> Java, Python, C#, Dart, Go, C, JavaScript, TypeScript, PHP,
+				SQL<br>
+				<strong>Frameworks:</strong> Spring Boot, Angular, Vue.js, Flutter, Laravel, Django,
+				.NET MVC<br>
+				<strong>Data and tools:</strong> Oracle, PostgreSQL, MySQL, MongoDB, Git, GitLab,
+				Docker, AWS, Firebase, Kafka, Axon, OpenAI API<br>
+				<strong>Spoken:</strong> Arabic (native), English (fluent), French (intermediate)
+			</p>
+		</section>
 
-<section id="resume">
-  <h2>Resume</h2>
-  <p>A one-page, single-column, ATS-friendly resume, tailored to the ONCF offer below.</p>
-  <div class="btns">
-    <a class="btn primary" href="assets/Youness_Hattabi_Resume_ONCF.pdf">Open tailored resume (PDF)</a>
-    <a class="btn" href="assets/Youness_HATTABI_Resume.pdf">General resume (PDF)</a>
-  </div>
-  <iframe class="doc-frame" src="assets/Youness_Hattabi_Resume_ONCF.pdf" title="Resume"></iframe>
-</section>
+		<section id="resume">
+			<h2>Resume</h2>
+			<p>A one-page, single-column, ATS-friendly resume.</p>
+			<div class="btns">
+				<a class="btn" href="assets/Youness_HATTABI_Resume.pdf">General resume (PDF)</a>
+			</div>
+			<iframe class="doc-frame" src="assets/Youness_HATTABI_Resume.pdf" title="Resume"></iframe>
+		</section>
 
-<section id="offer">
-  <h2>Job offer and cover letter</h2>
-  <p>The offer: <strong>Development of a GRC (Governance, Risk and Compliance) platform</strong>, ONCF, DSID, Rabat. Pre-hiring internship of 3 to 6 months, reference 2026/42. It asks for Java Spring Boot, React.js and Power BI. The listing is now expired, so I saved a copy.</p>
-  <div class="btns">
-    <a class="btn primary" href="assets/Youness_Hattabi_Cover_Letter_ONCF.pdf">Cover letter (PDF)</a>
-    <a class="btn" href="assets/ONCF_Job_Offer_2026-42.pdf">Offer, saved copy (PDF)</a>
-    <a class="btn" href="https://oncf.etalent.ma/offre/323">Original listing</a>
-  </div>
-  <iframe class="doc-frame" src="assets/Youness_Hattabi_Cover_Letter_ONCF.pdf" title="Cover letter"></iframe>
-</section>
+		<section id="offer">
+			<h2>Job offer and cover letter</h2>
+			<p>The offer: <strong>Development of a GRC (Governance, Risk and Compliance) platform</strong>,
+				ONCF, DSID, Rabat. Pre-hiring internship of 3 to 6 months, reference 2026/42. It asks
+				for Java Spring Boot, React.js and Power BI. The listing is now expired, so I saved a
+				copy.</p>
+			<div class="btns">
+				<a class="btn primary" href="assets/Youness_Hattabi_Cover_Letter_ONCF.pdf">Cover letter
+					(PDF)</a>
+				<a class="btn" href="assets/ONCF_Job_Offer_2026-42.pdf">Offer, saved copy (PDF)</a>
+				<a class="btn" href="https://oncf.etalent.ma/offre/323">Original listing</a>
+			</div>
+			<iframe class="doc-frame" src="assets/Youness_Hattabi_Cover_Letter_ONCF.pdf"
+				title="Cover letter"></iframe>
+		</section>
 
-<section id="evaluation">
-  <h2>Course evaluation</h2>
-  <p>My honest review of the Digital Professional Communication course, which taught me how to build everything on this page.</p>
-  <div class="btns"><a class="btn primary" href="assets/Youness_Hattabi_Course_Evaluation.pdf">Read the evaluation (PDF)</a></div>
-</section>
+		<section id="evaluation">
+			<h2>Course evaluation</h2>
+			<p>My honest review of the Digital Professional Communication course, which taught me how to
+				build everything on this page.</p>
+			<div class="btns"><a class="btn primary"
+					href="assets/Youness_Hattabi_Course_Evaluation.pdf">Read the evaluation
+					(PDF)</a></div>
+		</section>
 
-<section id="videos">
-  <h2>Videos</h2>
-  <p class="meta">To embed: upload each video to YouTube as unlisted, then replace the placeholder with an iframe using its embed link.</p>
-  <div class="grid">
-    <div>
-      <h3>1. Self-introduction (1 min)</h3>
-      <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID_INTRO" allowfullscreen title="Self-introduction"></iframe> -->
-      <div class="video">Coming soon</div>
-    </div>
-    <div>
-      <h3>2. Pitch (3 min)</h3>
-      <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID_PITCH" allowfullscreen title="Pitch"></iframe> -->
-      <div class="video">Coming soon</div>
-    </div>
-    <div>
-      <h3>3. About this hyperdoc (1 min)</h3>
-      <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID_HYPERDOC" allowfullscreen title="Hyperdoc overview"></iframe> -->
-      <div class="video">Coming soon</div>
-    </div>
-  </div>
-</section>
+		<section id="videos">
+			<h2>Videos</h2>
+			<p class="meta">To embed: upload each video to YouTube as unlisted, then replace the placeholder
+				with an iframe using its embed link.</p>
+			<div class="grid">
+				<div>
+					<h3>1. Self-introduction (1 min)</h3>
+					<!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID_INTRO" allowfullscreen title="Self-introduction"></iframe> -->
+					<div class="video">Coming soon</div>
+				</div>
+				<div>
+					<h3>2. Pitch (3 min)</h3>
+					<!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID_PITCH" allowfullscreen title="Pitch"></iframe> -->
+					<div class="video">Coming soon</div>
+				</div>
+				<div>
+					<h3>3. About this hyperdoc (1 min)</h3>
+					<!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID_HYPERDOC" allowfullscreen title="Hyperdoc overview"></iframe> -->
+					<div class="video">Coming soon</div>
+				</div>
+			</div>
+		</section>
 
-<section id="links">
-  <h2>Links and contact</h2>
-  <div class="btns">
-    <a class="btn" href="https://www.linkedin.com/in/youness-hattabi">LinkedIn</a>
-    <a class="btn" href="https://github.com/Youness1194">GitHub</a>
-    <a class="btn primary" href="mailto:hattabiyouness@gmail.com">hattabiyouness@gmail.com</a>
-  </div>
-  <p class="meta" style="margin-top:14px">Berrechid, Morocco | +212 6 51 84 70 81</p>
-</section>
+		<section id="links">
+			<h2>Links and contact</h2>
+			<div class="btns">
+				<a class="btn" href="https://www.linkedin.com/in/youness-hattabi">LinkedIn</a>
+				<a class="btn" href="https://github.com/Youness1194">GitHub</a>
+				<a class="btn primary"
+					href="mailto:hattabiyouness@gmail.com">hattabiyouness@gmail.com</a>
+			</div>
+			<p class="meta" style="margin-top:14px">Berrechid, Morocco | +212 6 51 84 70 81</p>
+		</section>
 
-</main>
+	</main>
 
-<footer>Youness Hattabi | Hyperdoc, English course, Semester 4 | ENSET Mohammedia</footer>
+	<footer>Youness Hattabi | Hyperdoc, English course, Semester 4 | ENSET Mohammedia</footer>
 </body>
+
 </html>
